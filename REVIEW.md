@@ -1,14 +1,20 @@
-# Restaurant Reservation — Code Review & Interview Prep
+# Restaurant Reservation — Code Review
+
+## Теория вынесена в отдельные файлы
+
+- [Concurrency (Java)](theory/concurrency.md)
+- [Транзакции и изоляция (PostgreSQL)](theory/database_transactions.md)
+- [Индексы (PostgreSQL)](theory/database_indexes.md)
+- [Распределённые системы](theory/distributed_systems.md)
+- [Тестирование — JUnit, Mockito, пирамида](theory/testing.md)
+- [Microservice Patterns — System Design](theory/microservice_patterns.md)
 
 ## Содержание
 1. [Разбор кода](#разбор-кода)
-2. [Concurrency](#concurrency)
-3. [Транзакции и изоляция — теория](#транзакции-и-изоляция--теория)
-4. [Уровни изоляции в PostgreSQL — практика](#уровни-изоляции-в-postgresql--практика)
-5. [MVCC и VACUUM](#mvcc-и-vacuum)
-6. [MVCC и уровни изоляции — глубокая связь](#mvcc-и-уровни-изоляции--глубокая-связь)
-7. [Индексы в PostgreSQL](#индексы-в-postgresql)
-8. [Распределённые системы](#распределённые-системы)
+2. [Concurrency](#concurrency) → см. [theory/concurrency.md](theory/concurrency.md)
+3. [Транзакции и изоляция](#транзакции-и-изоляция--теория) → см. [theory/database_transactions.md](theory/database_transactions.md)
+4. [Индексы в PostgreSQL](#индексы-в-postgresql) → см. [theory/database_indexes.md](theory/database_indexes.md)
+5. [Распределённые системы](#распределённые-системы) → см. [theory/distributed_systems.md](theory/distributed_systems.md)
 
 ---
 
